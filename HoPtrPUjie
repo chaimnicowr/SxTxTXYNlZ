@@ -1,0 +1,11 @@
+import random
+
+list_numbers = []
+
+for i in range(10):
+    list_numbers.append(random.randint(1, 100))
+
+list_numbers.sort()
+
+print("List of random numbers in ascending order:")
+print(list_numbers)
